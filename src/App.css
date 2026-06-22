@@ -66,23 +66,7 @@ body::before{
   animation:fadeUp 1.2s ease;
 }
 
-.hero h1{
-  font-size:4rem;
-  font-weight:800;
 
-  background:linear-gradient(
-    90deg,
-    #ffffff,
-    #D4AF37,
-    #ffffff
-  );
-
-  
-
-  text-shadow:
-    0 0 15px rgba(212,175,55,.3),
-    0 0 35px rgba(212,175,55,.15);
-}
 
 .hero h2{
   color:#D4AF37;
